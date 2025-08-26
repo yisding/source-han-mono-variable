@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Source Han Mono Variable Font Test</title>
+    <style>
+        @font-face {
+            font-family: 'Source Han Mono VF';
+            src: url('./build/variable/SourceHanMono-VF.ttf') format('truetype-variations');
+            font-weight: 250 900;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+            background: #f5f5f5;
+        }
+        
+        h1 {
+            color: #333;
+            border-bottom: 2px solid #0066cc;
+            padding-bottom: 0.5rem;
+        }
+        
+        .controls {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+        }
+        
+        .control-group {
+            margin-bottom: 1.5rem;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: #555;
+        }
+        
+        input[type="range"] {
+            width: 100%;
+            margin-bottom: 0.5rem;
+        }
+        
+        .value-display {
+            display: inline-block;
+            background: #0066cc;
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 4px;
+            font-variant-numeric: tabular-nums;
+            min-width: 60px;
+            text-align: center;
+        }
+        
+        .sample-text {
+            font-family: 'Source Han Mono VF', monospace;
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 2rem;
+            transition: font-weight 0.1s ease;
+        }
+        
+        .sample-large {
+            font-size: 48px;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+        
+        .sample-medium {
+            font-size: 24px;
+            line-height: 1.4;
+            margin-bottom: 1rem;
+        }
+        
+        .sample-small {
+            font-size: 16px;
+            line-height: 1.6;
+        }
+        
+        .code-sample {
+            background: #282c34;
+            color: #abb2bf;
+            padding: 1rem;
+            border-radius: 4px;
+            overflow-x: auto;
+        }
+        
+        .preset-buttons {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+        
+        .preset-btn {
+            padding: 0.5rem 1rem;
+            background: #f0f0f0;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        
+        .preset-btn:hover {
+            background: #0066cc;
+            color: white;
+            border-color: #0066cc;
+        }
+        
+        .preset-btn.active {
+            background: #0066cc;
+            color: white;
+            border-color: #0066cc;
+        }
+        
+        .info-panel {
+            background: #fffbf0;
+            border-left: 4px solid #ff9800;
+            padding: 1rem;
+            margin-bottom: 2rem;
+            border-radius: 4px;
+        }
+        
+        .info-panel h3 {
+            margin-top: 0;
+            color: #e65100;
+        }
+    </style>
+</head>
+<body>
+    <h1>Source Han Mono Variable Font Test</h1>
+    
+    <div class="info-panel">
+        <h3>About This Variable Font</h3>
+        <p>
+            <strong>Weight Axis Range:</strong> 250 (ExtraLight) to 900 (Heavy)<br>
+            <strong>Default Weight:</strong> 400 (Regular)<br>
+            <strong>Masters:</strong> 7 weight masters (ExtraLight, Light, Normal, Regular, Medium, Bold, Heavy)<br>
+            <strong>Total Glyphs:</strong> 65,535<br>
+            <strong>File Size:</strong> ~20 MB
+        </p>
+    </div>
+    
+    <div class="controls">
+        <div class="control-group">
+            <label for="weight">Weight: <span class="value-display" id="weightValue">400</span></label>
+            <input type="range" id="weight" min="250" max="900" value="400" step="1">
+            
+            <div class="preset-buttons">
+                <button class="preset-btn" onclick="setWeight(250)">ExtraLight (250)</button>
+                <button class="preset-btn" onclick="setWeight(300)">Light (300)</button>
+                <button class="preset-btn" onclick="setWeight(350)">Normal (350)</button>
+                <button class="preset-btn active" onclick="setWeight(400)">Regular (400)</button>
+                <button class="preset-btn" onclick="setWeight(500)">Medium (500)</button>
+                <button class="preset-btn" onclick="setWeight(700)">Bold (700)</button>
+                <button class="preset-btn" onclick="setWeight(900)">Heavy (900)</button>
+            </div>
+        </div>
+        
+        <div class="control-group">
+            <label for="fontSize">Font Size: <span class="value-display" id="fontSizeValue">24px</span></label>
+            <input type="range" id="fontSize" min="12" max="72" value="24" step="1">
+        </div>
+    </div>
+    
+    <div class="sample-text" id="mainSample">
+        <div class="sample-large">
+            Source Han Mono
+        </div>
+        
+        <div class="sample-medium">
+            The quick brown fox jumps over the lazy dog<br>
+            0123456789 !@#$%^&*()_+-=[]{}|;':",./<>?
+        </div>
+        
+        <div class="sample-small">
+            <strong>Latin:</strong> ABCDEFGHIJKLMNOPQRSTUVWXYZ abcdefghijklmnopqrstuvwxyz<br>
+            <strong>Numbers:</strong> 0 1 2 3 4 5 6 7 8 9<br>
+            <strong>Symbols:</strong> ! @ # $ % ^ & * ( ) _ + - = [ ] { } | ; ' : " , . / < > ?<br>
+            <strong>Japanese:</strong> あいうえお カキクケコ 漢字<br>
+            <strong>Korean:</strong> 가나다라마 한글<br>
+            <strong>Chinese:</strong> 中文字体 繁體字
+        </div>
+        
+        <div class="code-sample">
+            <pre>// Variable font test code
+function testVariableFont(weight) {
+    const font = new Font('Source Han Mono');
+    font.weight = weight; // 250 to 900
+    font.apply();
+    console.log(`Weight set to: ${weight}`);
+}</pre>
+        </div>
+    </div>
+    
+    <script>
+        const weightSlider = document.getElementById('weight');
+        const weightValue = document.getElementById('weightValue');
+        const fontSizeSlider = document.getElementById('fontSize');
+        const fontSizeValue = document.getElementById('fontSizeValue');
+        const mainSample = document.getElementById('mainSample');
+        const presetButtons = document.querySelectorAll('.preset-btn');
+        
+        function updateFont() {
+            const weight = weightSlider.value;
+            const fontSize = fontSizeSlider.value;
+            
+            weightValue.textContent = weight;
+            fontSizeValue.textContent = fontSize + 'px';
+            
+            mainSample.style.fontVariationSettings = `'wght' ${weight}`;
+            mainSample.querySelector('.sample-medium').style.fontSize = fontSize + 'px';
+            
+            // Update active preset button
+            presetButtons.forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            // Find closest preset
+            const presets = [250, 300, 350, 400, 500, 700, 900];
+            const closest = presets.reduce((prev, curr) => 
+                Math.abs(curr - weight) < Math.abs(prev - weight) ? curr : prev
+            );
+            
+            if (Math.abs(closest - weight) < 10) {
+                const index = presets.indexOf(closest);
+                if (index !== -1) {
+                    presetButtons[index].classList.add('active');
+                }
+            }
+        }
+        
+        function setWeight(weight) {
+            weightSlider.value = weight;
+            updateFont();
+        }
+        
+        weightSlider.addEventListener('input', updateFont);
+        fontSizeSlider.addEventListener('input', updateFont);
+        
+        // Animate through weights on load
+        setTimeout(() => {
+            let demo = setInterval(() => {
+                let current = parseInt(weightSlider.value);
+                if (current < 900) {
+                    weightSlider.value = current + 10;
+                    updateFont();
+                } else {
+                    clearInterval(demo);
+                    setTimeout(() => {
+                        weightSlider.value = 400;
+                        updateFont();
+                    }, 500);
+                }
+            }, 20);
+        }, 1000);
+    </script>
+</body>
+</html>

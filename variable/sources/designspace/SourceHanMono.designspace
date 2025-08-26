@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="250" maximum="900" default="400"/>
+  </axes>
+  <sources>
+    <source filename="/Users/yi.ding/Code/ex/source-han-mono-variable/.conductor/yisding-hamburg/ExtraLight/OTC/SourceHanMono-ExtraLight.otf" familyname="Source Han Mono" stylename="ExtraLight">
+      <location>
+        <dimension name="Weight" xvalue="250"/>
+      </location>
+    </source>
+    <source filename="/Users/yi.ding/Code/ex/source-han-mono-variable/.conductor/yisding-hamburg/Light/OTC/SourceHanMono-Light.otf" familyname="Source Han Mono" stylename="Light">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </source>
+    <source filename="/Users/yi.ding/Code/ex/source-han-mono-variable/.conductor/yisding-hamburg/Normal/OTC/SourceHanMono-Normal.otf" familyname="Source Han Mono" stylename="Normal">
+      <location>
+        <dimension name="Weight" xvalue="350"/>
+      </location>
+    </source>
+    <source filename="/Users/yi.ding/Code/ex/source-han-mono-variable/.conductor/yisding-hamburg/Regular/OTC/SourceHanMono-Regular.otf" familyname="Source Han Mono" stylename="Regular">
+      <lib copy="1"/>
+      <groups copy="1"/>
+      <features copy="1"/>
+      <info copy="1"/>
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="/Users/yi.ding/Code/ex/source-han-mono-variable/.conductor/yisding-hamburg/Medium/OTC/SourceHanMono-Medium.otf" familyname="Source Han Mono" stylename="Medium">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </source>
+    <source filename="/Users/yi.ding/Code/ex/source-han-mono-variable/.conductor/yisding-hamburg/Bold/OTC/SourceHanMono-Bold.otf" familyname="Source Han Mono" stylename="Bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </source>
+    <source filename="/Users/yi.ding/Code/ex/source-han-mono-variable/.conductor/yisding-hamburg/Heavy/OTC/SourceHanMono-Heavy.otf" familyname="Source Han Mono" stylename="Heavy">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance familyname="Source Han Mono" stylename="ExtraLight" filename="instance_ufo/SourceHanMono-ExtraLight.ufo">
+      <location>
+        <dimension name="Weight" xvalue="250"/>
+      </location>
+    </instance>
+    <instance familyname="Source Han Mono" stylename="Light" filename="instance_ufo/SourceHanMono-Light.ufo">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+      </location>
+    </instance>
+    <instance familyname="Source Han Mono" stylename="Normal" filename="instance_ufo/SourceHanMono-Normal.ufo">
+      <location>
+        <dimension name="Weight" xvalue="350"/>
+      </location>
+    </instance>
+    <instance familyname="Source Han Mono" stylename="Regular" filename="instance_ufo/SourceHanMono-Regular.ufo">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance familyname="Source Han Mono" stylename="Medium" filename="instance_ufo/SourceHanMono-Medium.ufo">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+      </location>
+    </instance>
+    <instance familyname="Source Han Mono" stylename="Bold" filename="instance_ufo/SourceHanMono-Bold.ufo">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+      </location>
+    </instance>
+    <instance familyname="Source Han Mono" stylename="Heavy" filename="instance_ufo/SourceHanMono-Heavy.ufo">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

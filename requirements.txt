@@ -1,0 +1,5 @@
+fontmake==3.10.1
+fonttools[ufo]==4.59.1
+defcon==0.12.2
+ufoLib2==0.18.1
+cu2qu==1.6.7.post2
